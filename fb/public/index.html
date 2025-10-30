@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to Firebase Hosting</title>
+
+    <!-- update the version number as needed -->
+    <script defer src="/__/firebase/12.4.0/firebase-app-compat.js"></script>
+    <!-- include only the Firebase features as you need -->
+    <script defer src="/__/firebase/12.4.0/firebase-auth-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-database-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-firestore-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-functions-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-messaging-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-storage-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-analytics-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-remote-config-compat.js"></script>
+    <script defer src="/__/firebase/12.4.0/firebase-performance-compat.js"></script>
+    <!-- 
+      initialize the SDK after all desired features are loaded, set useEmulator to false
+      to avoid connecting the SDK to running emulators.
+    -->
+    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+
+  </head>
+  <body>
+
+    <h1>
+      PACKET TRACER
+    </h1>
+    <h2>
+      Hva er det?
+    </h2>
+    <h4>
+      (100% ikke skrevet med ChatGPT) <br>
+      Cisco Packet Tracer er et kraftig nettverkssimuleringsverktøy utviklet av Cisco Systems. Programmet brukes primært til opplæring, planlegging og testing av nettverksløsninger uten behov for fysisk utstyr. Det gir brukeren muligheten til å bygge, konfigurere og feilsøke virtuelle nettverk i et trygt og kostnadsfritt miljø.
+
+      Packet Tracer brukes mye i utdanning, spesielt innen IT og nettverksteknologi, som en del av Cisco Networking Academy. Programmet støtter et bredt spekter av Cisco-enheter, inkludert rutere, svitsjer, trådløse aksesspunkter og sluttbrukerenheter som PC-er og servere. Brukerne kan simulere trafikkflyt, teste protokoller som TCP/IP, DHCP, DNS og OSPF, og observere hvordan nettverket reagerer i sanntid.
+
+      Ved å bruke Cisco Packet Tracer kan studenter og fagfolk utvikle praktiske ferdigheter i nettverksdesign og -administrasjon, eksperimentere med komplekse topologier og forstå hvordan ulike komponenter samhandler i et nettverksmiljø.
+    </h4>
+    <h2>
+      Hvorfor bruker vi det?
+    </h2>
+    <h4>
+      Fordi onde skapninger som Joakim og Torbjørn sier det.
+    </h4>
+    <p>
+      <h2>
+        Installasjon:
+      </h2>
+      <ul>
+        <li>
+          Gå til <a href="https://www.netacad.com/">Cisco Networking Academy</a>
+        </li>
+        <li>
+          Opprett konto.
+        </li>
+        <li>
+          Gå til "Resourcs -> Download Packet Tracer".
+        </li>
+        <li>
+          Last ned.
+        </li>
+      </ul>
+    </p>
+    <p>
+      <h2>
+        UI
+      </h2>
+      <h4>
+        Etter du har åpnet packet tracer, så ser du flere ui seksjoner:
+      </h4>
+      <ul>
+        <li>
+          Enhetsliste: Finnes nederst, har ulike komponenter som rutere, switcher, datamaskiner, etc.
+        </li>
+        <li>
+          Arbeidsområdet: Den største seksjonen, midt i skjermen. Her plasserer du komponentene.
+        </li>
+        <li>
+          Navigeringsfunksjoner: Øverst, her finner du lagring, zooming, simulering, slike ting.
+        </li>
+      </ul>
+    </p>
+    <p>
+      <h2>
+        Lag et nettverk:
+      </h2>
+      <ul>
+        <li>
+          <h3>
+            Plasser enhetene:
+          </h3>
+          <h4>
+            Dra to eller fler datamaskiner inn i arbeidsområdet sammen med en switch.
+          </h4>
+        </li>
+        <li>
+          <h3>
+            Koble dem sammen:
+          </h3>
+          <h4>
+            Naviger til Connections(lynet) i enhetslista, derreter velg Copper Straight-Through(Standarden for ethernet)
+          </h4>
+        </li>
+        <li>
+          <h3>
+            Sett opp statisk IP:
+          </h3>
+          <h4>
+            Dobbelklikk datamaskinen du vil konfigurere. <br>
+            Naviger til "Desktop -> IP Configuration" <br>
+            Skriv inn IP og subnett-maske.
+          </h4>
+        </li>
+        <li>
+          <h3>
+            Test:
+          </h3>
+          <h4>
+            Dobbelklikk deg inn i en av maskinene. <br>
+            Naviger til "Desktop -> Command Prompt" <br>
+            Skriv inn kommando: <br>
+            >   Ping "Annen IP" <br>
+            , men bytt "Annen IP" med IPen til den andre maskinen.
+          </h4>
+        </li>
+      </ul>
+    </p>
+  </body>
+</html>
